@@ -1,0 +1,8 @@
+name: de_ai_ui
+title: "界面去 AI 味"
+description: "Use when the user asks to 做界面/页面/空间/App UI、改版、说界面太丑或有 AI 味、要效果图、或让审查一个界面好不好看时，按去 AI 味流程走：先定气质和设计 tokens（8pt 间距、克制色彩、统一线性图标、字体阶梯），再出效果图确认、实现、自检截图，前后对比交付；只审查时用十维清单打分给改法。用户选定的风格（像素风、品牌色、批准过的效果图）不许以去 AI 味为名抹掉。普通一次性问答不触发。"
+category: "Design"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
